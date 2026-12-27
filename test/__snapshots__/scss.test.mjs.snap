@@ -534,6 +534,11 @@ exports[`Scss rules matches snapshots 1`] = `
     ],
     "value-keyword-case": [
       "lower",
+      {
+        "ignoreKeywords": [
+          "currentColor",
+        ],
+      },
     ],
     "value-no-vendor-prefix": null,
   },
