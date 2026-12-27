@@ -8,6 +8,9 @@
 
 ## Unreleased
 
+CSS and SCSS now accept both `currentColor` and `currentcolor`. Running
+`stylelint --fix` preserves either spelling.
+
 ## 3.0.0
 
 To install this version with npm, run `npm install stylelint-config-gds@3.0.0`.

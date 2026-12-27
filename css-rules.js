@@ -141,6 +141,9 @@ module.exports = {
     // https://stylelint.io/user-guide/rules/shorthand-property-no-redundant-values/
     // Originates from: https://github.com/alphagov/govuk-frontend/blob/e248b4027102b2684f592a0501630075bdfa1fab/config/.sass-lint.yml#L436
     'shorthand-property-no-redundant-values': true,
+    // Allow currentColor without changing the casing of other SVG keywords.
+    // https://stylelint.io/user-guide/rules/value-keyword-case/
+    'value-keyword-case': ['lower', { ignoreKeywords: ['currentColor'] }],
     // This rule expects autoprefixer to be used but we don't consistently use
     // that tool across GDS products.
     // https://stylelint.io/user-guide/rules/value-no-vendor-prefix/
